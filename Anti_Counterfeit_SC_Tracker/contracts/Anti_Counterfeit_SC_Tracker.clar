@@ -350,7 +350,6 @@
     )
   )
 )
-
 ;; Verify product authenticity with full chain validation
 (define-public (verify-product-chain (product-id uint))
   (let 
