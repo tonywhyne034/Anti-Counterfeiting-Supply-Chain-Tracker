@@ -211,7 +211,6 @@
     )
   )
 )
-
 ;; Transfer product ownership
 (define-public (transfer-product 
     (product-id uint) 
