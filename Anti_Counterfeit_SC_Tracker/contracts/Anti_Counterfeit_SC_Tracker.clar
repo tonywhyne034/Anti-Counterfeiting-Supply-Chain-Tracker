@@ -313,7 +313,6 @@
     )
   )
 )
-
 ;; Mark product as counterfeit (only contract owner can do this)
 (define-public (mark-counterfeit (product-id uint) (reason (string-ascii 256)))
   (let 
