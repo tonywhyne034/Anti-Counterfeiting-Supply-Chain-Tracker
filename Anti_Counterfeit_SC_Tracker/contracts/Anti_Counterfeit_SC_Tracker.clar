@@ -95,7 +95,6 @@
 (define-read-only (get-product-counter)
   (ok (var-get product-counter))
 )
-
 ;; Verify product ownership
 (define-read-only (verify-ownership (product-id uint) (claimed-owner principal))
   (match (map-get? products { product-id: product-id })
