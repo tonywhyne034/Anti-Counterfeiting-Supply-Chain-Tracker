@@ -138,7 +138,6 @@
 )
 
 ;; Public functions
-
 ;; Register a new participant
 (define-public (register-participant (participant principal) (name (string-ascii 64)) (role uint))
   (let
