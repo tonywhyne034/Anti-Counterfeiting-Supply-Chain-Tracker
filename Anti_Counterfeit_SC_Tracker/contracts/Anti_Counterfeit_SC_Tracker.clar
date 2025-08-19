@@ -73,7 +73,6 @@
 (define-read-only (get-product (product-id uint))
   (map-get? products { product-id: product-id })
 )
-
 ;; Get participant details
 (define-read-only (get-participant (participant principal))
   (map-get? participants { participant: participant })
